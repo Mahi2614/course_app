@@ -1,0 +1,32 @@
+name: educourse
+description: 'A new Flutter project.'
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.7.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_svg: ^2.2.0
+  google_fonts: ^6.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/svg/bell.svg
+    - assets/svg/menu.svg
+    - assets/svg/t0.svg
+    - assets/svg/t1.svg
+    - assets/svg/t2.svg
+    - assets/svg/t3.svg
+    - assets/svg/search.svg
+    - assets/svg/boy.svg
+    - assets/svg/men.svg
+    - assets/svg/contact.svg
